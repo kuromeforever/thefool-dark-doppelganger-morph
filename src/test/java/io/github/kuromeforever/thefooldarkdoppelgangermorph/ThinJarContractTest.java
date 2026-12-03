@@ -54,10 +54,10 @@ class ThinJarContractTest {
                     zip.getInputStream(zip.getEntry("META-INF/mods.toml")).readAllBytes(),
                     StandardCharsets.UTF_8
             );
-            assertTrue(metadata.contains("version=\"0.1.5\""));
+            assertTrue(metadata.contains("version=\"0.1.6\""));
             assertTrue(metadata.contains("versionRange=\"[0.3.0,0.4.1)\""));
             assertTrue(metadata.contains("modId=\"bettermorph\""));
-            assertTrue(metadata.contains("versionRange=\"[0.0.54,)\""));
+            assertTrue(metadata.contains("versionRange=\"[0.0.76,)\""));
             assertTrue(metadata.contains("modId=\"traveloptics\""));
             assertTrue(metadata.contains("versionRange=\"[6.3.0-1.20.1,)\""));
             assertTrue(entries.contains("thefool_dark_doppelganger_morph.mixins.json"));

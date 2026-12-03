@@ -63,7 +63,7 @@ class NetworkLifecycleAndDedicatedServerContractTest {
                 "src/main/java/io/github/kuromeforever/thefooldarkdoppelgangermorph/lifecycle/DarkDoppelgangerLifecycle.java"
         );
         for (String hook : Set.of(
-                "IdentitySwapCallback", "IdentityChangedCallback", "LivingDeathEvent", "PlayerEvent.Clone",
+                "MorphEvents.beforeSwap", "MorphEvents.onChanged", "LivingDeathEvent", "PlayerEvent.Clone",
                 "PlayerLoggedOutEvent", "PlayerChangedDimensionEvent", "LevelEvent.Unload", "ServerStoppingEvent"
         )) {
             assertTrue(lifecycle.contains(hook), hook);

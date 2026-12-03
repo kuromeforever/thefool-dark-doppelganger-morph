@@ -8,3 +8,5 @@
 
 
 2026-09-15：结束段按来源实际动画长度计算，控制器结束与取消时清空排队动作并复位；未知长度有界回退，结束段最长六秒。 本轮证据入口：`docs/ai/handoffs/2026-09-15-creature-runtime-feedback.md`。
+
+2026-12-03　[0.1.6 公共事件迁移与构建验收](handoffs/2026-12-03-bettermorph-events.md)。

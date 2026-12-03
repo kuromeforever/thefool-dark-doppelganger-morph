@@ -1,5 +1,7 @@
 # 当前上下文
 
+0.1.6 已切换到 BetterMorph 0.0.76 的公共事件接口。构建与对照见[交接](handoffs/2026-12-03-bettermorph-events.md)。
+
 ## 2026-09-18 多人反馈修复
 
 0.1.5实施灵魂来源前置与原生会话上下文，状态见[本轮交接](handoffs/2026-09-18-multiplayer-feedback.md)。

@@ -6,7 +6,7 @@
 
 - Dark Doppelganger 9.8.2：Boss/仆从、法术、出生状态和动画。
 - AOM 0.3.0 本轮构建：Morph API、Ability、BaseIdentity、NativeSession。
-- BetterMorph 0.0.63 编译验证：EntityUpdater 和 identity 同步，运行范围沿用元数据。
+- BetterMorph 0.0.76 编译验证：EntityUpdater 和 identity 同步，运行范围沿用元数据。
 - Iron 3.15.6：正式 AbstractSpell Registry、原生开始/持续/完成/中断。
 - Travel 6.3.0-1.20.1：三项来源法术、五条 humanoid 动画。
 - GeckoLib 4.8.4：控制器时钟、初始骨骼快照和只读 baked animation。

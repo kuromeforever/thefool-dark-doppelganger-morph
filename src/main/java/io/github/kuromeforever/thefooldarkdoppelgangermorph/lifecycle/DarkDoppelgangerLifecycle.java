@@ -1,12 +1,11 @@
 package io.github.kuromeforever.thefooldarkdoppelgangermorph.lifecycle;
 
 import io.github.kuromeforever.thefooldarkdoppelgangermorph.runtime.DarkDoppelgangerSpellSessions;
-import dev.architectury.event.EventResult;
+import liushuangwuyin.bettermorph.api.event.MorphEventResult;
 import io.github.kuromeforever.thefooldarkdoppelgangermorph.client.DarkDoppelgangerClientActions;
 import io.github.kuromeforever.thefooldarkdoppelgangermorph.network.DarkDoppelgangerActionSessions;
 import io.github.kuromeforever.thefooldarkdoppelgangermorph.runtime.BladeComboService;
-import liushuangwuyin.bettermorph.api.event.IdentityChangedCallback;
-import liushuangwuyin.bettermorph.api.event.IdentitySwapCallback;
+import liushuangwuyin.bettermorph.api.event.MorphEvents;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraftforge.api.distmarker.Dist;
@@ -32,13 +31,13 @@ public final class DarkDoppelgangerLifecycle {
             return;
         }
         MinecraftForge.EVENT_BUS.register(INSTANCE);
-        IdentitySwapCallback.EVENT.register((player, newIdentity) -> {
+        MorphEvents.beforeSwap((player, newIdentity) -> {
             identityChanging(player, newIdentity);
-            return EventResult.pass();
+            return MorphEventResult.PASS;
         });
-        IdentityChangedCallback.EVENT.register((player, newIdentity) -> {
+        MorphEvents.onChanged((player, newIdentity) -> {
             identityChanging(player, newIdentity);
-            return EventResult.pass();
+            return MorphEventResult.PASS;
         });
         initialized = true;
     }
